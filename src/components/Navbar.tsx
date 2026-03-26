@@ -98,7 +98,7 @@ export default function Navbar() {
   );
 
   return (
-    <div className="fixed top-0 left-0 right-0 z-50">
+    <div className="fixed top-0 left-0 right-0 z-40">
       {/* Top Bar */}
       <div className="bg-slate-900">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-1.5">
@@ -152,7 +152,7 @@ export default function Navbar() {
           boxShadow: scrolled ? "0 1px 3px 0 rgba(0, 0, 0, 0.15)" : "none",
         }}
       >
-        <div className="grid grid-cols-[auto_1fr_auto] items-center px-3 sm:px-4 py-4">
+        <div className="flex items-center justify-between px-3 sm:px-4 py-4">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-1 shrink-0">
             <span className="text-xl font-bold tracking-widest text-white font-heading">
@@ -164,7 +164,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <div className="hidden items-center justify-center gap-6 lg:flex">
+          <div className="hidden items-center justify-center gap-6 lg:flex flex-1">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -236,7 +236,7 @@ export default function Navbar() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="relative z-60 flex items-center gap-2 rounded-full border border-white/30 px-4 py-2 lg:hidden"
+            className="relative z-[60] flex items-center gap-2 rounded-full border border-white/30 px-4 py-2 lg:hidden"
             aria-label="Toggle menu"
           >
             <AnimatePresence mode="wait">
@@ -286,7 +286,7 @@ export default function Navbar() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
-                className="fixed inset-0 z-40 bg-black/20 backdrop-blur-sm lg:hidden"
+                className="fixed inset-0 z-50 bg-black/20 backdrop-blur-sm lg:hidden"
                 onClick={() => setMobileOpen(false)}
               />
 
@@ -295,7 +295,7 @@ export default function Navbar() {
                 initial="hidden"
                 animate="visible"
                 exit="exit"
-                className="fixed right-0 top-0 z-50 flex h-full w-[80vw] max-w-sm flex-col bg-white px-6 pt-24 pb-8 shadow-2xl lg:hidden"
+                className="fixed right-0 top-0 z-[55] flex h-full w-[80vw] max-w-sm flex-col bg-white px-6 pt-24 pb-8 shadow-2xl lg:hidden"
               >
                 <div className="flex flex-col gap-1 overflow-y-auto">
                   {navLinks.map((link) => (

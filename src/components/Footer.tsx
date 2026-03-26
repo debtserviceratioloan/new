@@ -141,8 +141,25 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* Legal Disclaimers */}
+        <div className="mt-14 border-t border-slate-700/60 pt-8 space-y-4">
+          <p className="text-xs leading-relaxed text-slate-400">
+            <strong className="text-slate-300">DebtServiceRatioLoan.com</strong> is a marketing platform and is not a lender, bank, or mortgage broker. We do not make loans, issue pre-approvals, lock rates, or make credit decisions. Our role is limited to connecting consumers with independently licensed mortgage professionals who specialize in DSCR (Debt Service Coverage Ratio) loans and investment property financing. All loan applications are subject to credit approval by the participating lender. Not all applicants will qualify. Loan terms, rates, and product availability vary by lender and by state and are subject to change without notice.
+          </p>
+          <p className="text-xs leading-relaxed text-slate-400">
+            This website is not registered with the Nationwide Multistate Licensing System (NMLS). All mortgage lending and brokerage services are provided by licensed professionals who maintain their own NMLS registrations. Verify any mortgage professional&apos;s license at{" "}
+            <a href="https://www.nmlsconsumeraccess.org" target="_blank" rel="noopener noreferrer" className="text-teal-400 underline underline-offset-2 hover:text-teal-300">nmlsconsumeraccess.org</a>.
+          </p>
+          <p className="text-xs leading-relaxed text-slate-400">
+            The information on this website is for general informational and marketing purposes only and does not constitute financial advice, an offer to lend, or a solicitation. Any loan scenarios, examples, or estimates are hypothetical and for illustrative purposes only. By submitting your information, you consent to being contacted by licensed mortgage professionals by phone, email, or text message, including through automated means. Consent is not required to purchase any service. Message and data rates may apply.
+          </p>
+          <p className="text-xs leading-relaxed text-slate-400">
+            <strong className="text-slate-300">Equal Housing Opportunity.</strong> All participating lenders are Equal Housing Lenders and do not discriminate on the basis of race, color, religion, national origin, sex, familial status, disability, or any other class protected by applicable federal, state, or local law.
+          </p>
+        </div>
+
         {/* Bottom Bar */}
-        <div className="mt-14 rounded-lg bg-slate-800 px-6 py-4">
+        <div className="mt-6 rounded-lg bg-slate-800 px-6 py-4">
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <p className="text-xs text-slate-400">
               &copy; {year} DebtServiceRatioLoan.com. All rights reserved.

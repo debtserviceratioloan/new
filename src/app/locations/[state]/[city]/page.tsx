@@ -18,11 +18,11 @@ interface Props {
   params: Promise<{ state: string; city: string }>;
 }
 
+export const dynamicParams = true;
+export const revalidate = 86400;
+
 export async function generateStaticParams() {
-  return cities.map((c) => ({
-    state: getStateSlug(c.state),
-    city: c.slug,
-  }));
+  return []; // rendered on-demand, then cached for 24h
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

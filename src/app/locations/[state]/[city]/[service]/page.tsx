@@ -19,18 +19,12 @@ interface Props {
   params: Promise<{ state: string; city: string; service: string }>;
 }
 
+// Build on-demand with ISR — too many combos (cities × services) for static build
+export const dynamicParams = true;
+export const revalidate = 86400; // re-generate every 24h
+
 export async function generateStaticParams() {
-  const params: { state: string; city: string; service: string }[] = [];
-  for (const city of cities) {
-    for (const service of services) {
-      params.push({
-        state: getStateSlug(city.state),
-        city: city.slug,
-        service: service.slug,
-      });
-    }
-  }
-  return params;
+  return []; // all pages rendered on first request, then cached
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

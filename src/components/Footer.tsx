@@ -108,28 +108,40 @@ export default function Footer() {
                 </a>
               </li>
               <li className="leading-relaxed">
-                477 Madison Ave<br />
-                New York, NY 10022
+                <a href="https://maps.google.com/?q=477+Madison+Ave+New+York+NY+10022" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-teal-400">
+                  477 Madison Ave<br />
+                  New York, NY 10022
+                </a>
               </li>
               <li className="leading-relaxed">
-                5901 NW 183rd St<br />
-                Miami Gardens, FL 33015
+                <a href="https://maps.google.com/?q=5901+NW+183rd+St+Miami+Gardens+FL+33015" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-teal-400">
+                  5901 NW 183rd St<br />
+                  Miami Gardens, FL 33015
+                </a>
               </li>
               <li className="leading-relaxed">
-                1100 Poydras St Building<br />
-                New Orleans, LA 70163
+                <a href="https://maps.google.com/?q=1100+Poydras+St+New+Orleans+LA+70163" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-teal-400">
+                  1100 Poydras St Building<br />
+                  New Orleans, LA 70163
+                </a>
               </li>
               <li className="leading-relaxed">
-                7457 Harwin Dr<br />
-                Houston, TX 77036
+                <a href="https://maps.google.com/?q=7457+Harwin+Dr+Houston+TX+77036" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-teal-400">
+                  7457 Harwin Dr<br />
+                  Houston, TX 77036
+                </a>
               </li>
               <li className="leading-relaxed">
-                801 S Figueroa St<br />
-                Los Angeles, CA 90017
+                <a href="https://maps.google.com/?q=801+S+Figueroa+St+Los+Angeles+CA+90017" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-teal-400">
+                  801 S Figueroa St<br />
+                  Los Angeles, CA 90017
+                </a>
               </li>
               <li className="leading-relaxed">
-                254 Commercial St<br />
-                Portland, ME 04101
+                <a href="https://maps.google.com/?q=254+Commercial+St+Portland+ME+04101" target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-teal-400">
+                  254 Commercial St<br />
+                  Portland, ME 04101
+                </a>
               </li>
             </ul>
             <Link
@@ -179,6 +191,20 @@ export default function Footer() {
               </Link>
             </div>
           </div>
+        </div>
+
+        <div className="mt-3 text-center">
+          <p className="text-[11px] text-slate-500">
+            Built and managed by{" "}
+            <a
+              href="https://www.fullloopcrm.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-slate-400 hover:text-white"
+            >
+              Full Loop CRM
+            </a>
+          </p>
         </div>
       </div>
     </footer>
